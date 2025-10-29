@@ -114,7 +114,7 @@
 
 \begin{center}
     \textbf{\Huge \scshape Cameron Wolff} \\ \vspace{1pt}
-    \small 949-922-0667 $|$ \href{mailto:x@x.com}{\underline{cameron.wolff@proton.me}} $|$ 
+    \small 949-922-0667 $|$ \href{mailto:cameron.wolff@proton.me}{\underline{cameron.wolff@proton.me}} $|$ 
     \href{https://www.linkedin.com/in/camwolff02/}{\underline{linkedin.com/in/camwolff02}} $|$
     \href{https://github.com/camwolff02}{\underline{github.com/camwolff02}}
 \end{center}
@@ -131,25 +131,39 @@
       {Bachelor of Science in Computer Science}{06/2025}
   \resumeSubHeadingListEnd
 
-
 %-----------EXPERIENCE-----------
 \section{Experience}
   \resumeSubHeadingListStart
+<<<<<<< Updated upstream
+=======
+    \resumeSubheading
+      {Flight Software Intern}{06/2025 -- 09/2025}
+      {Relativity Space}{}
+      \resumeItemListStart
+        \resumeItem{Designed a generic variable-frequency scheduler in Rust for core flight SW, made a system-frequency task into a configurable frequency task.}
+        \resumeItem{Reduced CPU time by 99\% for configuration tasks. Merged optimization into core FSW codebase controlling sensors/actuators/compute on rocket.}
+        \resumeItem{Built a greenfield GNC code-generation tool using Python and Jinja templating for generating flight software from multi-repo configs.}
+        \resumeItem{Published artifacts for aerospace teams. Validated in CI simulation and an Aeon R engine hot-fire.}
+        \resumeItem{Established CI/CD to company standards. Added lint/format/unit tests; released to internal PyPI.}
+        \resumeItem{Aligned Vehicle SW, Test Engineering, and GNC on interfaces, ownership, and pipeline integration.}
+        \resumeItem{Enabled runtime GNC configuration swaps. Saves engineers hours per update.}
+        \resumeItem{\textit{Environment:} Linux, Rust, Python, CI/CD, unit testing, hardware-in-the-loop testing.}
+      \resumeItemListEnd
+>>>>>>> Stashed changes
 
     \resumeSubheading
       {Research Associate Intern}{06/2024 -- 09/2024}
-      {BMSIS Young Scientist Program at NASA Ames Research Center}{}
+      {BMSIS Young Scientist Program at NASA Ames}{}
       \resumeItemListStart
-        \resumeItem{Designed data pipeline to take Plotly graph from an R script to Django to a HTML client, enabling users to dynamically update visualizations stored on the server.}
-        \resumeItem{Ported genetic data graphs from static PNG to interactable Plotly webpages, enabling Scientists to explore data.}
-        \resumeItem{Developed and deployed full stack web application to Ames’s servers, enabling integration with the NASA GeneLab Visualization Portal.}
-        \resumeItem{Presented live web app demo virtually to end users, NASA Ames Data Processing staff.}
+        \resumeItem{Built a reliable data pipeline and deployment flow (R/Plotly $\rightarrow$ Python/Django $\rightarrow$ JS/HTML client) with server-side rendering and dynamic updates.}
+        \resumeItem{Deployed to Ames servers and integrated with NASA GeneLab Visualization Portal. Emphasized testing, logging, and reproducible build environments.}
       \resumeItemListEnd
 
   \resumeSubheading
       {Undergraduate Research Intern}{11/2022 -- 10/23}
       {SDO Exploration and Research Community for Heliophysics}{}
       \resumeItemListStart
+<<<<<<< Updated upstream
         \resumeItem{Developed an AI search engine that enables content-based image retrieval of solar images for astronomers.}
         \resumeItem{Followed unit test driven development, used AGILE sprints and mob programming for fast paced collaborative development.}
         \resumeItem{Trained a simple siamese neural network on the SDO/AIA satellite dataset, ensuring astronomers could see accurate search results.}
@@ -162,20 +176,16 @@
         \resumeItem{Researched using AI to generate DAGs for modeling astronaut medical risks, enabling biologists to understand human health in space.}
         \resumeItem{Presented research on effectiveness of MMHC algorithm at American Gravitational and Space Research Conference.}
     \resumeItemListEnd
+=======
+        \resumeItem{Implemented content-based image retrieval for solar imagery; focused on data pipelines and evaluation to ensure accurate, performant search.}
+        \resumeItem{Practiced TDD and Agile sprints with mob programming to ship reliable features under research timelines.}
+      \resumeItemListEnd
+>>>>>>> Stashed changes
   \resumeSubHeadingListEnd
-  
-% -----------Multiple Positions Heading-----------
-%    \resumeSubSubheading
-%     {Software Engineer I}{Oct 2014 - Sep 2016}
-%     \resumeItemListStart
-%        \resumeItem{Apache Beam}
-%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
-%     \resumeItemListEnd
-%    \resumeSubHeadingListEnd
-%-------------------------------------------
 
 %-----------PROJECTS-----------
 \section{Projects}
+<<<<<<< Updated upstream
     \resumeSubHeadingListStart
       \resumeProjectHeading
           {\textbf{Software Lead} $|$ Cal Poly Space Systems | \emph{C++,  Linux, Git,  ROS2, micro-ROS, esp32}}{03/2024 -- Present}
@@ -202,16 +212,38 @@
              \resumeItem{Mentored new students through workshops on ROS2 and Python, ensuring the success of future teams.}
           \resumeItemListEnd
     \resumeSubHeadingListEnd
+=======
+  \resumeSubHeadingListStart
+   \resumeProjectHeading
+      {\textbf{Avionics Lead} $|$ Cal Poly Space Systems | \emph{C/C++, Rust, Python, Linux, Zenoh/UDP, FlatBuffers}}{03/2024 -- Present}
+      \resumeItemListStart
+        \resumeItem{Led flight computer design on ARM SBC: component selection, full electrical block diagram, and sensor bring-up integrating 9-DoF IMUs, altimeters, GPS, and LoRa into a flight-tested Linux stack.}
+        \resumeItem{Implemented distributed flight and ground SW: telemetry ingestion, transport, and visualization using Foxglove and WebSockets.}
+        \resumeItem{Built system networking and data model in Rust/Python using Zenoh over UDP and FlatBuffers; building reliable telemetry/command routing across flight computer, engine controller, fueling station, and mission control.}
+        \resumeItem{Owned electrical and software system design across subteams for liquid-rocket avionics and GSE. Led common software framework and hardware interface adoption improving reliability, usability, and maintainability.}
+      \resumeItemListEnd
 
-%
+    \resumeProjectHeading
+      {\textbf{Mercury Messenger} | \emph{Dart/Flutter, Java Spring Boot, MySQL}}{\href{https://github.com/Room-E15/mercury}\emph{github.com/Room-E15/mercury}}
+      \resumeItemListStart
+        \resumeItem{Shipped an emergency messaging app with multi-device sync and client telemetry; CI, issue tracking, and unit tests for reliable releases.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+>>>>>>> Stashed changes
+
 %-----------PROGRAMMING SKILLS-----------
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
+<<<<<<< Updated upstream
      \textbf{Languages}{: Python, C/C++, Java, R, JavaScript, ARM Assembly, HTML/CSS, XML, JSON, URDF } \\
      \textbf{Frameworks}{: Django, unittest, ROS2, micro-ROS, JavaFX, JUnit, JQuery } \\
      \textbf{Developer Tools}{: Git, Linux server, VIM, VS Code, PyCharm, IntelliJ, Jupyter, Docker, Python venv, conda, Gazebo} \\
      \textbf{Libraries}{: pandas, NumPy, Matplotlib, Plotly, OpenCV, Streamlit, Scikit-learn, Pytorch Lightning}
+=======
+     \textbf{Languages}{: C/C++, Rust, Java, Python} \\
+     \textbf{Developer Tools}{: Git, Unix/Bash, Docker, GDB, Valgrind, Python Venv, Vim} \\
+>>>>>>> Stashed changes
     }}
  \end{itemize}
 
